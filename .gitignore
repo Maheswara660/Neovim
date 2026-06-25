@@ -1,0 +1,39 @@
+# --- Neovim / Vim Temporary Files ---
+*.swp
+*.swo
+*.swn
+*.swm
+*.swp.nobackup
+*~
+
+# --- Neovim Undo / Backup / Sessions ---
+*.un~
+*.bak
+*.backup
+session.*
+.netrwhist
+
+# --- Logs ---
+*.log
+lazy-report.txt
+
+# --- OS-specific Files ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# --- Package Managers / Dependency Caches ---
+# (Usually we don't run node_modules/venv in nvim config, but good to have)
+node_modules/
+.venv/
+venv/
+env/
+.env
+
+# --- Local Test / Reproduce Scripts ---
+repro.lua
+.repro/
